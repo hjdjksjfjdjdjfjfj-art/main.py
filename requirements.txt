@@ -3,7 +3,7 @@ tgcrypto
 redis
 kvsqlite
 requests
-httpx[http2]
+httpx
 aiohttp
 psutil
 py-cpuinfo
@@ -18,7 +18,8 @@ Pillow
 numpy
 opencv-python-headless
 onnxruntime
-yt-dlp
+yt-dlp[default]
+deno
 youtube-search
 cloudscraper
 wget
